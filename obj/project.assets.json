@@ -2223,23 +2223,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\53422480862\\.nuget\\packages\\": {},
+    "C:\\Users\\53054035883\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\53422480862\\Desktop\\bibliotec_MVC_dev\\bibliotec_MVC_dev.csproj",
-      "projectName": "bibliotec_MVC_dev",
-      "projectPath": "C:\\Users\\53422480862\\Desktop\\bibliotec_MVC_dev\\bibliotec_MVC_dev.csproj",
-      "packagesPath": "C:\\Users\\53422480862\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\53422480862\\Desktop\\bibliotec_MVC_dev\\obj\\",
+      "projectUniqueName": "C:\\Users\\53054035883\\Desktop\\Bibliotec_MVC_dev\\Bibliotec_MVC_dev.csproj",
+      "projectName": "Bibliotec_MVC_dev",
+      "projectPath": "C:\\Users\\53054035883\\Desktop\\Bibliotec_MVC_dev\\Bibliotec_MVC_dev.csproj",
+      "packagesPath": "C:\\Users\\53054035883\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\53054035883\\Desktop\\Bibliotec_MVC_dev\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\53422480862\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\53054035883\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

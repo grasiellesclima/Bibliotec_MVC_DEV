@@ -1,21 +1,20 @@
 using System;
 using System.Collections.Generic;
-using System.Collections.Specialized;
 using System.ComponentModel.DataAnnotations;
-using System.Linq;
-using System.Threading.Tasks;
+using Bibliotec_MVC_DEV.Models;
 
-namespace bibliotec_MVC_dev.Models
+
+namespace Bibliotec_MVC_dev.Models
 {
-    public class Usuario
+    public class Usuarios
     {
         [Key]
-        public int id { get; set; }
+
+        public int Id { get; set; }
 
         [Required]
         [StringLength(20)]
         public string Matricula { get; set; } = null!;
-
 
         public bool Ativo { get; set; }
 
@@ -26,24 +25,23 @@ namespace bibliotec_MVC_dev.Models
 
         [Required]
         [StringLength(100)]
+
         public string Email { get; set; } = null!;
 
         [Required]
-        [StringLength(100)]
+        [StringLength(50)]
+
         public string Senha { get; set; } = null!;
 
         [Required]
         [StringLength(11)]
-        public string Numcel { get; set; } = null!;
+
+        public string NumCel { get; set; } = null!;
 
 
-        public bool TipoBib { get; set; } 
-        // 0 ou false= aluno;, 1 ou true = bibliotecaria
+        public bool TipoBib { get; set; }
+        // 0 ou false
 
-        public ICollection<Reserva> reservas {get; set; } = new
-        List<Reserva>();
-
-
-
+        public ICollection<Reserva> Reservas { get; set; } = new List <Reserva>();
     }
 }

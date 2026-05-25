@@ -1,8 +1,6 @@
-
 using Microsoft.AspNetCore.Mvc;
 
-
-namespace bibliotec_MVC_dev.Controllers;
+namespace Bibliotec_MVC_dev.Controllers;
 
 public class HomeController : Controller
 {
@@ -11,5 +9,4 @@ public class HomeController : Controller
         return View();
     }
 
-    
 }
